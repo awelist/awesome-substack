@@ -92,6 +92,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Beehiiv](https://www.beehiiv.com/) – Newsletter platform with advanced analytics.
 - [Revue](https://www.getrevue.co/) – (Now sunset by Twitter/X).
 - [Buttondown](https://buttondown.email/) – A minimalist email newsletter tool.
+- [Email Marketing Pricing Data](https://github.com/saasstackreview/email-marketing-pricing-data) – Open, CC BY 4.0 dataset comparing email-marketing pricing across 16 tools (114 rows), with official-page check dates; useful when weighing Substack alternatives by price.
 
 ## Related Lists
 
