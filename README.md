@@ -33,6 +33,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Substack Help Center](https://substack.com/help) – Official documentation and support.
 - [Start a Substack Newsletter](https://substack.com/) – Launch your first issue.
 - [Substack Guide](https://on.substack.com/p/the-substack-guide) – An official guide from the Substack team.
+- [Substack Archive Search](https://neocortexai.in/substack-archive-search) - Chrome extension to index and search any Substack publication archive offline.
 
 ## Writing & Publishing
 
